@@ -6,3 +6,4 @@
 - patch 5 — gungnir condor — markov muse
 - patch 6 — gungnir condor — markov muse
 - patch 7 — gungnir condor — markov muse
+- patch 8 — gungnir condor — markov muse
